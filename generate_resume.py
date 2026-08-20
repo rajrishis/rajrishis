@@ -131,7 +131,7 @@ def build():
     target.alignment = WD_ALIGN_PARAGRAPH.CENTER
     set_paragraph_spacing(target, before=1, after=2, line=200)
     r = target.add_run(
-        "Staff Software Engineer  ·  Full-Stack & Distributed Systems  ·  Kafka / APIs / Cloud Reliability"
+        "Staff Software Engineer  ·  Full-Stack  ·  GenAI / LangGraph  ·  Kafka & Cloud Reliability"
     )
     set_run_font(r, size=11, bold=True, color=ACCENT)
 
@@ -147,15 +147,12 @@ def build():
     heading(doc, "Professional Summary")
     body_para(
         doc,
-        "Software engineer with 7+ years of hands-on full-stack and backend development, owning "
-        "design, build, test, and production operations for scalable business systems. Strong computer "
-        "science foundation (data structures, algorithms, OOP, design patterns) with deep experience in "
-        "Java, Spring Boot, REST APIs, SQL, and event-driven architectures. Proven delivery of "
-        "high-throughput Apache Kafka pipelines, microservices, and front-end applications, with "
-        "SRE-minded reliability work: observability (Prometheus, Grafana, distributed tracing), "
-        "latency/error SLOs, consumer lag, and 99.9% production reliability. Collaborates across "
-        "product, operations, and stakeholders to turn requirements into automated, maintainable tools "
-        "and services for e-commerce, digital banking, IAM, and financial platforms.",
+        "Software engineer with 7+ years of hands-on full-stack development, owning design, build, test, "
+        "and production operations. Strong CS fundamentals with Java, Python, Spring Boot, React, REST APIs, "
+        "and SQL. Builds high-throughput Kafka pipelines and production GenAI platforms (LangGraph multi-agent "
+        "workflows, MCP tool servers) that automate support and incident investigation. SRE-minded reliability: "
+        "Prometheus, Grafana, OpenTelemetry, 99.9% transactional reliability. Partners across teams to turn "
+        "requirements into tools and services for e-commerce, banking, IAM, and financial platforms.",
         size=10.5,
         after=2,
     )
@@ -165,32 +162,37 @@ def build():
     skill_line(
         doc,
         "Languages & CS",
-        "Java (expert), SQL; OOP, collections, multithreading, exception handling, data structures, algorithms, design patterns",
+        "Java, Python, SQL, TypeScript/JavaScript; OOP, multithreading, data structures, algorithms, design patterns",
     )
     skill_line(
         doc,
         "Full-stack",
-        "HTML, CSS, JavaScript; Angular (micro-frontends); REST APIs, JSON, XML, SOAP; VS Code / IntelliJ; UI aligned to product UX",
+        "React, HTML, CSS, JavaScript; Angular (micro-frontends); REST APIs, JSON, XML; SSE; VS Code / IntelliJ",
     )
     skill_line(
         doc,
         "Backend & APIs",
-        "Spring Boot, Spring MVC, Spring Core, Spring Data JPA / Hibernate, JDBC; API design, integration, and consumption",
+        "Spring Boot, Spring MVC, Spring Data JPA / Hibernate; Python/Starlette; API design, integration, and consumption",
+    )
+    skill_line(
+        doc,
+        "GenAI & ML tooling",
+        "LLMs, LangGraph (stateful graphs, ReAct), multi-agent orchestration, MCP tool servers, human-in-the-loop workflows",
     )
     skill_line(
         doc,
         "Streaming & data",
-        "Apache Kafka (consumer groups, partitions, concurrency, guaranteed delivery, lag); SQL Server; relational data modeling",
+        "Apache Kafka (consumer groups, partitions, concurrency, lag); SQL Server, Azure SQL, BigQuery",
     )
     skill_line(
         doc,
         "Cloud, Linux & SRE",
-        "Docker, Kubernetes, Pivotal Cloud Foundry (PCF); Linux production environments (CPU, memory, storage, networking); IAM / access control; Jenkins, Bamboo, Git, Bitbucket",
+        "Kubernetes (WCNP), Docker, PCF; Linux (CPU, memory, storage, networking); IAM/OAuth/ACLs; Jenkins, Bamboo, Git",
     )
     skill_line(
         doc,
         "Observability",
-        "Prometheus, Grafana, Micrometer (p50/p95/p99 latency, throughput, error rates), structured logging, correlation IDs, distributed tracing",
+        "Prometheus, Grafana, Micrometer, OpenTelemetry, structured logging, correlation IDs",
     )
     skill_line(
         doc,
@@ -200,7 +202,7 @@ def build():
     skill_line(
         doc,
         "Domains",
-        "Marketplace fulfillment, digital banking, identity & access management (Keycloak, RBAC, IDP integration), equity / stock plan services",
+        "Marketplace fulfillment, digital banking, IAM (Keycloak, RBAC), L2 support / incident automation, equity services",
     )
 
     # --- Experience ---
@@ -216,42 +218,50 @@ def build():
     body_para(
         doc,
         "Ship With Walmart — Seller fulfillment platform integrating Walmart marketplace with third-party sellers. "
-        "End-to-end ownership of REST APIs and event-driven services (Spring Boot) orchestrating order acknowledgment, "
-        "shipment tracking, and inventory reconciliation across Seller Online Center (SOLC), internal services (SFF), "
-        "and Fulfillment Management System (FMS).",
+        "REST APIs and event-driven Spring Boot services for order acknowledgment, shipment tracking, and inventory "
+        "reconciliation across SOLC, SFF, and FMS.",
         size=10,
         after=2,
         italic=True,
     )
     bullet(
         doc,
-        " Designed, developed, tested, and deployed a Kafka consumer pipeline with dedicated consumer groups for "
-        "purchase orders, shipment updates, and FMS reconciliation, with guaranteed delivery under peak promotional load.",
+        " Built Kafka consumer pipelines (dedicated groups, configurable concurrency, partition assignment) for "
+        "purchase orders, shipments, and FMS reconciliation with guaranteed delivery under promotional peak load.",
     )
     bullet(
         doc,
-        " Built multi-threaded Kafka consumers with configurable concurrency and partition assignment to scale "
-        "throughput while protecting latency — Big Data / streaming reliability work across high-volume order events.",
+        " Implemented inventory validation/reconciliation and REST APIs (JSON) across SOLC, SFF, and FMS; production "
+        "flows targeting 99.9% reliability.",
     )
     bullet(
         doc,
-        " Implemented inventory quantity validation and automated reconciliation to detect and resolve discrepancies "
-        "between internal tracking and FMS snapshots, reducing manual ops toil.",
+        " Owned observability: Prometheus, Grafana, Micrometer (consumer lag, error rate, p50/p95/p99), correlation-ID "
+        "logs, and KPI dashboards for acknowledgment rate and shipment latency.",
+    )
+    body_para(
+        doc,
+        "Astra AI (CBT-India) — Production multi-agent GenAI platform (Kubernetes pilot) automating L2 ticket triage "
+        "and production alert investigation for engineering teams.",
+        size=10,
+        after=2,
+        italic=True,
     )
     bullet(
         doc,
-        " Owned SRE-style observability: Prometheus + Grafana + Micrometer metrics for consumer lag, processing rate, "
-        "error rate, and p50/p95/p99 latency; structured logs with correlation IDs for order-level tracing.",
+        " Designed Python/Starlette orchestrator and LangGraph agents (ticket triage + ReAct log investigation) that "
+        "cut manual log/dashboard/ticket digging from ~30 minutes to seconds–minutes; circuit-breakers and retries "
+        "on agent calls; Redis checkpointing for conversation memory.",
     )
     bullet(
         doc,
-        " Delivered real-time Grafana dashboards for system health and business KPIs (acknowledgment rate, shipment "
-        "confirmation latency, inventory sync accuracy) used by engineering and operations.",
+        " Built an MCP tool-server as the gated gateway to SWW shipment/billing data (Azure SQL, BigQuery) with OAuth "
+        "and per-tool ACLs; structured RCAs and GitHub fix-proposal PRs only after human approval.",
     )
     bullet(
         doc,
-        " Designed and consumed REST APIs (JSON) to integrate SOLC, SFF, and FMS; production systems targeting "
-        "99.9% reliability for high-volume transactional flows.",
+        " Shipped a React/TypeScript UI with SSE streaming of agent reasoning and HITL approvals; Prometheus and "
+        "OpenTelemetry across services; A2A registry so other teams onboard specialist agents via config.",
     )
 
     job_header(
@@ -312,13 +322,8 @@ def build():
     )
     bullet(
         doc,
-        " Led go-live support across environments, troubleshooting Linux/runtime issues (deployments, services, "
-        "defects) and mentoring interns; mapped client requirements into technical designs and API documentation.",
-    )
-    bullet(
-        doc,
-        " Supported full SDLC — requirements, functional/technical specs, coding, testing, and stakeholder "
-        "communication — including schedule, quality, and delivery coordination.",
+        " Led go-live support, mentored interns, and owned SDLC from requirements and API/UI design through testing "
+        "and stakeholder delivery.",
     )
 
     job_header(
@@ -385,9 +390,8 @@ def build():
     heading(doc, "Selected Strengths")
     body_para(
         doc,
-        "End-to-end ownership  ·  API design & integration  ·  Event-driven / Kafka reliability  ·  "
-        "Observability-first operations  ·  Full-stack delivery (UI + services)  ·  Cross-functional "
-        "communication  ·  Mentoring  ·  Production incident resolution",
+        "End-to-end ownership  ·  GenAI / multi-agent systems  ·  API & MCP integration  ·  Kafka reliability  ·  "
+        "Observability  ·  Full-stack (React + services)  ·  Cross-functional communication  ·  Mentoring",
         size=10.5,
         after=0,
     )
