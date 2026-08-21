@@ -1,7 +1,7 @@
 # Rajrishi Sharma
 **Staff Software Engineer · Full-Stack · GenAI / LangGraph · Kafka & Cloud Reliability**
 
-+91-7000854978 · rajrishisharma3@gmail.com · Bangalore, India · Hybrid
++91-7000854978 · rajrishisharma3@gmail.com · Bangalore, India
 
 ---
 
