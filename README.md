@@ -1,6 +1,6 @@
 # Rajrishi Sharma — Resume
 
-Staff Software Engineer–aligned resume (full-stack, Kafka, APIs, GenAI).
+Software Engineer resume (full-stack, Kafka, APIs, GenAI), tailored for a Staff-level application without claiming a Staff title.
 
 **Apply with the PDF** built from LaTeX:
 
