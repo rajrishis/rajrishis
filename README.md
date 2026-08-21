@@ -1,14 +1,14 @@
 # Rajrishi Sharma — Resume
 
-Software Engineer resume (full-stack, Kafka, APIs, GenAI), tailored for a Staff-level application without claiming a Staff title.
+Software Engineer resume (full-stack, Kafka, APIs, GenAI). Edit the Word file, then export to PDF.
 
-**Apply with the PDF** built from LaTeX:
+- **Word (edit this):** `Rajrishi_Sharma_Resume.docx`
+- Markdown: `Rajrishi_Sharma_Staff_Software_Engineer_Resume.md`
+- LaTeX / PDF: `Rajrishi_Sharma_Staff_Software_Engineer_Resume.tex` / `.pdf`
+
+Regenerate the Word file:
 
 ```bash
-pdflatex Rajrishi_Sharma_Staff_Software_Engineer_Resume.tex
+python3 generate_resume.py
 ```
-
-- Source: `Rajrishi_Sharma_Staff_Software_Engineer_Resume.tex`
-- PDF: `Rajrishi_Sharma_Staff_Software_Engineer_Resume.pdf`
-- Markdown (same content): `Rajrishi_Sharma_Staff_Software_Engineer_Resume.md`
 
